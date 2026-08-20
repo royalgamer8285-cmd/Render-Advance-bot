@@ -39,10 +39,10 @@ from aiohttp import web
 # --- CONFIGURATION (Load from Environment Variables for Render) ---
 API_ID = int(os.environ.get('API_ID',32853799 ))
 API_HASH = os.environ.get('API_HASH', '7618973ca6fa27183f6df27dfba88f26')
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '8811375454:AAE2d45X1XTERh6zRrDPMMZPNMYwibL_Ik4')
+BOT_TOKEN = os.environ.get('BOT_TOKEN', '8822105383:AAHg-YxDuLiYHTW2Ge-nsFhCeglEQKO4gQg')
 ADMIN_ID = int(os.environ.get('ADMIN_ID', 6864535438))  # Primary Admin
 
-MONGO_URI = os.environ.get('MONGO_URI', "mongodb+srv://tanmaysingh87op_db_user:RQKGjrYs5UNvHvtm@cluster0.7gpqqce.mongodb.net/?appName=Cluster0")
+MONGO_URI = os.environ.get('MONGO_URI', "mongodb+srv://alishalyfbuisness_db_user:aWwRhpw3NrcbSvaZ@cluster0.texmdkv.mongodb.net/?appName=Cluster0")
 PORT = int(os.environ.get('PORT', 8080)) # Render automatically assigns this
 
 # Folders
